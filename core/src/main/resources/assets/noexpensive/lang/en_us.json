@@ -1,0 +1,8 @@
+{
+  "noexpensive.max_leve.name": "Max Level",
+  "noexpensive.max_leve.description": "Maximum repair cost level",
+  "noexpensive.combine_higher.name": "Combine Higher",
+  "noexpensive.combine_higher.description": "Combining higher-level enchantments",
+  "noexpensive.compatibility.name": "Compatibility",
+  "noexpensive.compatibility.description": "Which enchantments may be combined with each other"
+}

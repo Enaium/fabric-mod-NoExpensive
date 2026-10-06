@@ -1,0 +1,8 @@
+{
+  "noexpensive.max_leve.name": "等级上限",
+  "noexpensive.max_leve.description": "修复花费的等级上限",
+  "noexpensive.combine_higher.name": "合并更高级",
+  "noexpensive.combine_higher.description": "是否允许合并更高级别的附魔",
+  "noexpensive.compatibility.name": "兼容性",
+  "noexpensive.compatibility.description": "哪些附魔可以互相合并"
+}

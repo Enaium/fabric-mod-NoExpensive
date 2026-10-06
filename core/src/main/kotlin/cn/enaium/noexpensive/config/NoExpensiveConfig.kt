@@ -19,5 +19,5 @@ object NoExpensiveConfig {
     var compatibility = ConfBuilder.create()
         .id("compatibility").name("Compatibility")
         .description("Compatibility")
-        .multimap<String, String>().build(mutableMapOf())
+        .multimap<String, String>().separator(':').build(mutableMapOf())
 }
