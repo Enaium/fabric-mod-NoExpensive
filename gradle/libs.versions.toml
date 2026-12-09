@@ -1,11 +1,11 @@
 [versions]
-kotlin = "2.4.0"
-fabricKotlin = "1.13.12+kotlin.2.4.0"
+kotlin = "2.5.0"
+fabricKotlin = "1.14.4+kotlin.2.5.0"
 publish = "2.2.1"
 fmg = "0.0.8"
-loom = "1.18-SNAPSHOT"
+loom = "1.19-SNAPSHOT"
 legacyLooming = "1.16-SNAPSHOT"
-mineconf = "1.2.0"
+mineconf = "+"
 
 [libraries]
 kotlin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }

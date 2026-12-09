@@ -1,6 +1,7 @@
 rootProject.name = "NoExpensive"
 
 include(":core")
+include(":game:26.4")
 include(":game:26.3")
 include(":game:26.2")
 include(":game:26.1.2")
